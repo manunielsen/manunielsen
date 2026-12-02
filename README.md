@@ -1,16 +1,23 @@
-## Hi there 👋
+# Herramientas pequeñas para problemas reales
 
-<!--
-**manunielsen/manunielsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me gusta construir utilidades concretas: fáciles de probar, claras sobre sus límites y, cuando tiene sentido, capaces de funcionar sin enviar tus datos a un servidor.
 
-Here are some ideas to get you started:
+## Proyecto destacado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Muletillómetro](https://github.com/manunielsen/muletillometro)
+
+Cuenta las muletillas y las palabras que repites en un audio en castellano. Genera una tarjeta con el resultado y procesa el audio localmente.
+
+- **Pruébalo en el navegador:** [muletillometro.manunielsen.com/probar.html](https://muletillometro.manunielsen.com/probar.html)
+- **Privacidad:** el audio no se sube.
+- **Dos modos:** versión web rápida y versión local con un modelo más preciso.
+- **Sin cifras mágicas:** el proyecto incluye una prueba para medir cuánto omite Whisper con tu propia voz.
+
+## Cómo enfoco los proyectos
+
+- Empiezo por una molestia real, no por una tecnología.
+- Prefiero una función bien resuelta a diez a medias.
+- La privacidad y el funcionamiento local son parte del diseño.
+- Documento también los límites y los errores esperables.
+
+Ahora estoy explorando nuevas herramientas sencillas que ahorren tiempo en tareas cotidianas.
